@@ -1,0 +1,9 @@
+# the game's own files: not ours, everyone fetches their own copy with "node src/download.mjs"
+game/
+# C# port of the game's physics: not distributed either
+search/Physics*.cs
+# laps and compiled programs stay on your machine
+laps/*
+!laps/README.md
+*.exe
+*.log
