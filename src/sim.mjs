@@ -42,11 +42,8 @@ export function loadPhysics() {
   return (cache = ctx.__sim); // { ky: creates a ride, qv: creates the track, Gd, ih, qd }
 }
 
-// People standing by the track can also bring the bike down. The game builds that list at run time, so it is not part of the download:
-// without game/people.json the simulation skips that check.
+// People standing by the track can also bring the bike down. The physics builds that list from the track itself when none is given.
 export function loadTrack() {
   const { qv } = loadPhysics();
-  const file = path.join(ROOT, 'game', 'people.json');
-  const people = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : [];
-  return { track: qv(JSON.parse(read('game', 'route.json')), JSON.parse(read('game', 'corridor.json')), people), people: people.length };
+  return { track: qv(JSON.parse(read('game', 'route.json')), JSON.parse(read('game', 'corridor.json'))) };
 }
