@@ -1,46 +1,40 @@
 # Where we are and what is missing
 
-As of December 24, 2026.
+As of December 29, 2026.
 
 ## Leaderboard, manual mode
 
 | Position | Time |
 |---|---|
-| 1st and 2nd | 24.50 s |
-| 3rd | 24.51 s |
-| 4th | 24.54 s |
-| 5th | 24.64 s |
-| 6th | 24.94 s |
-| 7th | 24.98 s |
-| 8th | 25.00 s |
-| 9th | 25.05 s |
-| **10th (this bot)** | **25.17 s** |
+| **1st (this bot)** | **25.17 s** |
+| 2nd | 25.22 s |
+| 3rd | 25.23 s |
+| 4th | 25.29 s |
+| 5th | 25.31 s |
+| 6th | 25.35 s |
+| 7th | 25.45 s |
+| 8th | 25.48 s |
+| 9th | 25.52 s |
+| 10th | 25.53 s |
 
-About 0.11 s is missing to tie with 9th place, and 0.67 s to reach 1st.
+The leaderboard was reset between December 24 and 29. When this lap was first published, it was 10th and the times ahead of it started at 24.50 s. The margin now is 0.05 s, so the position may not last.
 
 ## Why polishing is no longer enough
 
-The current lap is close to the limit of the path it takes. In about a dozen spots it passes a few millimetres from the wall. When the lap was at 25.20 s, we let the bots loose on a wider track, which does not count in the game. With 5 cm extra they reached 25.18 s; with 20 cm, 25.03 s, just under 9th place. That suggests polishing this path will not get there.
+The current lap is close to the limit of the path it takes. In about a dozen spots it passes a few millimetres from the wall. We tried to leave that path in three ways, and none worked:
 
-We have not proved that a better path exists. The nine times ahead suggest it does, but the leaderboard does not keep recordings of them.
+- **New lines from the second AI (Astra 6.3).** Its last package had 16. The best one saved 0.4 ms.
+- **A wider track that slowly closes.** The searches came back to the same line.
+- **A start rebuilt from scratch.** It was slower than the current one.
 
-## What we are doing
-
-We asked the second AI (Astra 6.3) for lines of a different family, not tweaks of the current one, on four sections:
-
-| Section | Why there may be time there |
-|---|---|
-| 16 to 76 m | brakes at 24 m and spends part of the exit without pedalling |
-| 160 to 232 m | during the hard braking from 181 to 194 m there is grip left to turn more |
-| 232 to 322 m | third jump: the bike lands crooked and takes a while to straighten |
-| 302 to 377 m | brakes at 312 m, pedals again and brakes once more at 338 m |
+We have not proved that a better path exists, or that it does not.
 
 ## What is missing
 
-1. Receive the new lines and ride each one on the original physics.
-2. Splice in the ones that save time and check the full lap.
-3. Ride in the real game only if the simulation improves the leaderboard position.
-4. Keep several different laps at each splice, not just the fastest, so the search does not always fall back to the same path.
-5. Redo the first 12 m, which have barely been touched: a review found 1.5 to 3 ms there.
+1. Finish the one line left open: landing the third jump 0.6 to 0.9 m further to the right, already turned. It is faster from 323 to 336 m and level with ours at 340 m, but loses time in the last braking zone and finishes in 25.26 s. That braking has not been polished.
+2. Keep several different laps at each splice, not just the fastest, so the search does not always fall back to the same path.
+3. Ride in the real game only if the simulation improves the leaderboard time.
+
+The best simulated lap was 25.1686 s, half a millisecond faster than the published one. Its file stayed on a computer we no longer have.
 
 The game's assisted mode is a separate effort and is not documented here.

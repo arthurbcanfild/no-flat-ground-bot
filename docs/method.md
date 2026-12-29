@@ -8,10 +8,11 @@ The game computes its physics 240 times per second, with no randomness: the same
 |---|---|---|
 | Original physics, in Node | about 230 ms | the judge: decides whether a lap counts |
 | C# port | about 10 ms | searching |
+| C++ port | about 5 ms | checking, and future searches |
 
-Measured on December 24, 2026, on a 4-core laptop busy with other work. On the 25.17 s lap both versions agree on the time to seven decimals.
+The first two were measured on December 24, 2026, on a 4-core laptop busy with other work; the C++ one on December 29, on a 4-core cloud machine, so the times are not directly comparable. On the 25.17 s lap all three agree on the time to seven decimals. The C++ port also matched the original step by step on 14 test laps, eight that finish and six that crash.
 
-The game builds the list of people standing by the track at run time, so it is not in the download. Without `game/people.json`, `check.mjs` warns that contact with them is not tested.
+The people standing by the track also bring the bike down. The physics builds their list from the track itself, so `check.mjs` tests that contact with no extra file.
 
 ## Following a lap
 
