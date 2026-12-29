@@ -35,8 +35,8 @@ The second AI is Astra 6.3, used at xhigh effort. It received the problem as equ
 On December 24 the times ahead of ours started at 24.50 s, and by that evening the whole top ten read exactly 24.50 s. We spent the rest of the day looking for how.
 
 - **Tyres and pedal allow it.** On the original physics, swapping the handlebar for perfect steering, which the game does not have, gives 24.34 s.
-- **The handlebar does not.** With the real steering, nothing we tried beat 25.17 s. That does not prove 24.50 s is impossible; we may not have found the way.
-- **No trick showed up.** In 3,526 laps with wild commands, the bike never got more grip than it should.
+- **The handlebar is the limit.** With the real steering, nothing we tried beat 25.17 s. That does not prove 24.50 s is impossible; we may not have found the way.
+- **No trick showed up.** In 3,526 laps with wild commands, the bike never got more grip than it should, except on the wood after the third jump, which our lap already uses.
 
 ## Recovering the lap after the reset
 
@@ -51,7 +51,7 @@ The computer with the laps was no longer available. What saved the lap was a tab
 - **Partial braking.** It showed gains in the simulation, but in the game the brake is either on or off.
 - **Cleaning up the short brake taps.** They looked like noise from the search. Replacing them with one continuous brake cost 10 to 13 ms.
 - **Lines of a different family.** The second AI sent 16 lines in its last package. The best saved 0.4 ms; the other families were 3 to 91 ms slower.
-- **Starting on a wider track and closing it in.** Four searches started with 20 cm more on each side. All of them came back to the line we already had.
+- **Starting on a wider track and closing it in.** Four searches started with 20 cm more on each side. All of them came back to the line we already had, so only the first was taken to the real walls: 25.213 s.
 - **Finding a shortcut or a physics glitch.** We read the code and compared it with the first public version of the game. Physics, track and timer are equivalent, and no shortcut showed up.
 
 ## What we learned
