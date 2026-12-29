@@ -2,7 +2,7 @@
 
 A bot that rides down the track of [No Flat Ground](https://split82.itch.io/no-flat-ground), a downhill bike game that runs in the browser, in manual mode. It is a personal project: the fun was seeing how low the time could go. The code and the searches were built in conversation with Claude. A second AI, Astra 6.3 (xhigh effort), proposed some of the lines.
 
-**Result on December 24, 2026:** 25.17 s on the game's leaderboard, 10th in the world. The bot rode the lap inside the game and sent it through the regular form.
+**Result on December 29, 2026:** 25.17 s, 1st in the world in manual mode. The leaderboard had been reset since the first time we published this lap, on December 24, when it was 10th. The bot rode the lap inside the game and it was sent through the regular form.
 
 ![Best simulated time, from 25.79 s on Dec 22 to 25.17 s on Dec 24](docs/img/progress.svg)
 
@@ -22,7 +22,7 @@ A bot that rides down the track of [No Flat Ground](https://split82.itch.io/no-f
 
 ## Running it
 
-You need [Node](https://nodejs.org) (tested on version 26). There are no packages to install.
+You need [Node](https://nodejs.org) (tested on versions 22 and 26). There are no packages to install.
 
 ```
 node src/download.mjs           # fetches the physics and the track from the game's site into game/
@@ -35,7 +35,7 @@ node charts/draw.mjs            # redraws the charts used in the docs
 ## What is not here
 
 - **The game's code and track.** They belong to the game's author. `src/download.mjs` fetches a copy for local use, which git ignores.
-- **The C# port of the physics.** It comes from the game's code. Without it, the programs in `search/` are there to read, but they do not compile.
+- **The C# and C++ ports of the physics.** They come from the game's code. Without the C# one, the programs in `search/` are there to read, but they do not compile.
 - **Finished laps and the script that plays on the site.** This repository tells how it was done; it is not a kit for sending times to the leaderboard.
 
 ## Folders

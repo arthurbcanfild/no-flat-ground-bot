@@ -2,8 +2,7 @@
 import { loadPhysics, loadTrack } from './sim.mjs';
 import { readLap, ride } from './lap.mjs';
 
-const physics = loadPhysics(), { track, people } = loadTrack();
-if (!people) console.log('(no list of people: contact with them is not checked)');
+const physics = loadPhysics(), { track } = loadTrack();
 for (const name of process.argv.slice(2)) {
   const steps = readLap(name), a = ride(physics, track, steps), b = ride(physics, track, steps);
   if (a.time !== b.time || a.p.s !== b.p.s) { console.log(name + ': REJECTED, two runs gave different results'); continue; }
